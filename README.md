@@ -58,3 +58,4 @@ python app.py
 ## 📈 Model Performance
 
 รัน `train_model.py` เพื่อดูผลการประเมินโมเดล (R², RMSE, MAE)
+# house-price-predict
